@@ -1,0 +1,46 @@
+# macOS / editor noise
+.DS_Store
+._*
+~$*
+.Rhistory
+
+# Secrets and local environment
+.env
+.venv/
+myenv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Large/generated working artifacts
+outputs/*
+!outputs/final_hailmary_gridlatent65_fixed_plus_trust6.json
+!outputs/final_hailmary_gridlatent65_fixed_plus_trust6_report.json
+!outputs/swarm_semantic_hints.json
+artifacts/
+_deck_extracted/
+_deck_render/
+teammate_handoff_bundle/
+teammate_handoff_bundle.zip
+
+# Raw challenge/persona data
+personas_json/
+personas_text/
+survey_*_labels.csv
+survey_*_numbers.csv
+final_test_questions.json
+sample_test_questions*.json
+
+# Large backups / duplicate exports
+*.backup-before-final-refresh.pptx
+A-Lightweight-Hybrid-System-for-Doppelganger-Prediction.backup-before-final-refresh.pptx
+
+
+# Unrelated later documentation
+BRANCHARNA_TEAM_DOCS/
+BranchArena_Combined_Plan.pdf

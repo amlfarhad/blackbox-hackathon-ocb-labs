@@ -1,0 +1,140 @@
+BlackBox Hackathon
+Hosted by Viraj Gandhi and Saurav Kanegaonkar
+
+Contents
+Blackbox Hackathon
+5.
+Judging Criteria
+4.
+Setting the Stage
+3.
+Timeline
+2.
+Introductions
+1.
+Some Advice
+6.
+Resources Available
+7.
+Submission Link, Format and Q/A
+
+Meet the team!
+Viraj Gandhi
+Co-Founder
+BlackBox Hackathon
+Saurav Kanegaonkar
+Co-Founder
+Rachel Bandelaria
+Logistics Expert
+
+Eric Duarte-McDermott
+Financial Supporter
+
+Your Judges!
+BlackBox Hackathon
+Professor Jörn 
+Boehnke
+Professor Ashwin Aravindakshan Nair
+
+BlackBox Hackathon
+9 AM, 3/23/26
+10 AM, 3/23/26
+6 AM, 3/24/26
+10 AM, 3/24/26
+Next 2 Weeks
+BlackBox Hackathon Kickoff!
+Timeline
+Test Data Released
+SUBMISSION DEADLINE
+Question, Datasets, and Relevant Resources Dropped
+Judgment, evaluations and final contenders
+
+BlackBox Hackathon
+"AI can write your emails, generate your assignment codes, and pass your exams. But can it become you?”
+You get an email from your boss in the morning. The company spends millions every year surveying thousands of customers. Recruiting, briefing, paying respondents. And now someone upstairs wants to know: what if AI could predict what people would say, before they even say it?
+
+You're given detailed profiles of real people: their personality, values, intelligence, risk tolerance, political leanings, how they behave when real money is on the table and much more!!
+
+Your doppelgänger will be tested. We'll ask it questions these people have already answered, but your doppelgänger has never seen.
+The closer your doppelgänger's answers match the real human, the better your doppelgänger.
+
+233 people. Unseen questions. 24 hours.
+
+BlackBox Hackathon
+Prediction Performance
+Presentation Clarity
+How we’ll measure the success of this project
+How clearly and confidently does the team communicate their approach, findings, and decisions. 
+
+For example, what metric did you use to judge one tool over the other, why one approach over another, etc.
+Methodology
+Quality of EDA, reasoning behind design choices, how you came about the final solution and why!
+
+Here we want to see all the different ideas you thought about implementing, and why some worked and some did not
+Final score on the private test set sent back via the API that would be released at the 2nd half of the hackathon!
+
+It will have enough details to understand how your doppelgänger is performing!
+Design Architecture
+The final solution
+Why this final one?
+What results are you seeing?
+
+What tools did you use?
+The goal here is we want to see the ingenuity behind your final solution.
+
+Office Hours
+Vast.ai 
+Hackathon participants who uses vast ai get some cool benefits!
+Datasets (all same data, just in different formats)
+JSON
+CSV
+Text File
+Challenge Document (relevant information pertaining to hackathon)
+Slide Deck
+Test Dataset
+To be released 3 hours before deadline
+Submission Form
+Team name, Team member names, pdf of presentation, and code
+List of key files and documents
+BlackBox Hackathon
+Resources
+Slack Channel - Blackbox hackathon
+Whatsapp Group - Blackbox Hackathon
+Communication
+03/23 -> 10AM - 1PM
+03/23 -> 4PM - 7PM
+03/24 -> 9AM - 10AM
+
+Advice 1
+The goal here is to solve the problem! Fancy, elegant designs are cool, but serve no purpose if the question is not being solved!
+
+Advice 2
+Really take the time to understand the dataset you are working with! Do the basic EDA, it will be super important when it comes to designing the solution
+
+Blackbox Hackathon
+Some Advice
+Advice 3
+Do not focus on building the “perfect model” in one go! Try things as you go along, and note down points. Very relevant for methodology!There is no one true answer!
+
+Advice 4
+Building the code using AI is the easy part, but designing will be challenging, so frame the question, and set clear goals to achieve with your team
+Advice 5
+Split the team work by taking advantage of the strengths! You only have 24 hours, with 3 hours for testing before submission
+
+Team Name
+Team Members’ Names
+PDF of Slide Deck
+TeamName_SlideDeck
+Any submissions past 10 am Tuesday, or any cases of modifying slides, code, or both after 10 am Tuesday will result in an immediate disqualification
+Post after 10 AM Tuesday on GitHub and LinkedIn
+
+Don’t forget to tag Viraj and Saurav :)
+Submission Format and Q/A
+Google Forms
+Naming Conventions
+LinkedIn Posts and Github
+Time to Submit is 10am Tuesday
+Blackbox Hackathon
+
+
+GOOD LUCK!

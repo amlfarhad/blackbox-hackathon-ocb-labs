@@ -1,0 +1,184 @@
+What did we actually do, in terms of method?
+
+We mainly used five ideas:
+
+1. Direct feature use
+- If the survey already measured something clearly, we used that signal directly.
+- Concept: tabular feature extraction
+- Execution: read the relevant survey columns and use them as respondent attributes.
+
+2. Feature aggregation
+- If one behavior was spread across multiple related survey responses, we combined them into one stronger summary signal.
+- Concept: composite feature engineering
+- Execution: convert related responses to numeric values, normalize if needed, then average or weighted-combine them into one feature.
+
+3. Question-to-signal matching
+- For a new question, we tried to figure out which respondent features should matter.
+- Concept: semantic mapping / retrieval-guided interpretation
+- Execution: use wording, question family, and similar survey items to decide which person features are relevant.
+
+4. Option scoring
+- We did not immediately predict one answer.
+- Concept: score-all-options then choose
+- Execution: assign a score to each possible answer for that person-question pair, then pick or calibrate from those scores.
+
+5. Selective reranking
+- When a question family was weak, we did not rebuild everything.
+- Concept: post-hoc ranking correction
+- Execution: keep the baseline, then reorder or reassign predictions inside weak blocks using stronger block-specific signals.
+
+
+So what does “we built a backbone” mean in method terms?
+
+It means:
+
+- we turned survey rows into respondent-level features
+- we used direct columns where possible
+- we built composite features where multiple responses pointed to the same tendency
+- we used that structured feature set as the base representation of each person
+
+So the coding concept is:
+- tabular preprocessing + engineered respondent representation
+
+Not:
+- “we just made a persona”
+
+
+How did we combine related responses?
+
+There were two cases:
+
+1. Survey-defined grouping
+- Some question sets already belonged together because the survey itself was built that way.
+- Concept: multi-item scale aggregation
+- Execution: group those items and summarize them.
+
+2. Custom grouping
+- Some broader traits were our own design choice.
+- Concept: hand-engineered composite features
+- Execution: decide which signals seem related, then explicitly combine them with formulas in code.
+
+And this is where honesty matters:
+
+- some of those custom groupings were LLM-assisted design choices
+- GPT helped reason about what seemed conceptually related
+- then we encoded those decisions explicitly in code
+
+So the runtime is code-based, but some of the feature design was GPT-assisted.
+
+
+How did GPT fit in, methodologically?
+
+Not as “the model.”
+
+Its role was mostly:
+
+- semantic interpretation
+- feature-design assistance
+- failure analysis
+- debugging and iteration support
+
+In plain terms:
+- GPT helped us reason about what a question was asking
+- GPT helped us decide what kinds of respondent signals might matter
+- GPT helped us think through why some weak blocks were failing
+
+So the concept is:
+- LLM-assisted system design and semantic mapping
+not
+- LLM-only prediction
+
+
+How did we handle new questions?
+
+Method-wise, this was:
+
+- retrieve or infer what kind of signal the question depends on
+- connect that question to the right respondent features
+- score answers accordingly
+
+That can be explained as:
+- a lightweight form of question understanding
+- or retrieval-guided semantic matching
+
+The key point:
+- we were not treating every question as raw text with no structure
+- we were trying to map it back to known kinds of respondent behavior
+
+
+What was the statistical layer actually doing?
+
+Conceptually:
+- calibration
+- stacking
+- reranking
+
+Execution-wise:
+- take baseline predictions
+- identify weak families
+- use stronger secondary signals to stabilize or reorder them
+
+So when you say “closer,” what that really means is:
+- a post-processing layer that improves weak parts without disturbing strong parts
+
+
+What was the real innovation in the approach?
+
+Not some exotic algorithm.
+
+It was the combination of:
+- feature-engineered respondent modeling
+- LLM-assisted question interpretation
+- selective reranking instead of global rewriting
+
+That’s why it worked better than a lot of naive alternatives.
+
+
+How is this different from traditional ML?
+
+Traditional ML would be:
+- take all columns
+- fit a model
+- predict directly
+
+We did more than that:
+- we manually structured respondent information
+- we interpreted new questions before prediction
+- we repaired weak blocks selectively after the baseline
+
+So the difference is:
+- more modular
+- more interpretable
+- more system-design-heavy
+
+
+How is this different from pure LLM prompting?
+
+Pure LLM prompting would be:
+- describe the person
+- ask the model to answer as them
+
+We did not rely on that.
+
+Instead:
+- the person representation lived in engineered features
+- GPT mostly helped with interpretation and iteration
+- the final prediction logic stayed structured
+
+So the difference is:
+- less roleplay
+- more controlled scoring
+
+
+What should you say if they ask “what exactly is the computational concept here?”
+
+Say:
+
+“The main concepts were tabular feature engineering, composite score construction, question-to-feature matching, option-level scoring, and selective reranking.”
+
+
+What should you say if they ask “how did you execute that?”
+
+Say:
+
+“We extracted direct respondent features from the survey, created additional summary features by combining related responses, used GPT to help interpret which features mattered for unseen questions, scored all answer options per person, and then selectively reranked weak question families using stronger block-specific signals.”
