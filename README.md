@@ -1,38 +1,56 @@
-# BlackBox Hackathon - OCB Labs
+# BlackBox / Generalization Lab
 
-Lightweight hybrid pipeline for predicting how respondents would answer unseen questions.
+BlackBox is a no-login sample workspace for evaluating whether a respondent-answer prediction approach generalizes beyond seen question wording.
 
-## Final Result
+The product compares a train-mean baseline with an interpretable latent hybrid, then lets an analyst inspect held-out cases, error slices, robustness checks, leakage guards, and a cautious deployment recommendation.
 
-- Final rank: 3rd place
-- Best score: 0.1638 correlation
-- Accuracy: 59.1%
+## Evidence boundary
 
-## Approach
+The original hackathon repository did not commit the raw survey/persona inputs or a hidden-answer key. The public workspace therefore uses a fixed-seed synthetic substitute. Its metrics are reproducible demo evidence, not claims about real respondents or the original leaderboard.
 
-The final system was a hybrid pipeline rather than one monolithic model.
+The historical materials report a 0.1638 correlation, 59.1% accuracy, and a 3rd-place result. Those values are shown in the UI as archive context only; they are not independently re-scored because the required inputs are absent.
 
-It combined:
+## Run locally
 
-- Survey-grounded respondent profiles built from direct survey signals and engineered summary features.
-- GPT-assisted question interpretation and feature-design reasoning.
-- Classical/statistical prediction and targeted reranking for weak question families.
+```bash
+python3 scripts/build_demo_artifact.py
+python3 scripts/check_demo_artifact.py
+python3 server.py
+```
 
-The main lesson was that broad global changes usually hurt. The strongest gains came from fixing structural issues, grounding predictions in survey signals, and selectively improving weak question families such as article-sharing behavior and source trust.
+Open <http://127.0.0.1:4173>.
 
-## Key Files
+Public deployment: <https://blackbox-generalization-lab.vercel.app>.
 
-- `blackbox_pipeline.py` - early/full prediction pipeline.
-- `src/predictor.py` - main structured respondent-profile and option-scoring engine.
-- `src/compile_swarm_semantics.py` - question-level semantic packet compiler.
-- `Ian's Stuff/pipeline.py` - statistical closer / stacked modeling path.
-- `submit.py` - final submission helper.
-- `outputs/final_hailmary_gridlatent65_fixed_plus_trust6.json` - best final prediction file.
-- `outputs/final_hailmary_gridlatent65_fixed_plus_trust6_report.json` - report for the best final artifact.
-- `A-Lightweight-Hybrid-System-for-Doppelganger-Prediction.pptx` - final presentation deck.
-- `professor_safe_qa.md` and `methodology_breakdown.txt` - presentation defense notes.
+The generator writes:
 
-## Notes
+- `data/demo_evaluation.json` — synthetic ground truth, predictions, metrics, and audit material used by tests;
+- `data/demo_payload.json` — redacted public payload;
+- `app/data/demo_payload.json` — the payload served to the browser.
 
-Raw survey/persona files and most generated outputs are intentionally excluded from git. The repository keeps the implementation, final artifact, final report, and presentation materials while avoiding local secrets and bulky intermediate files.
+The local server intentionally does not serve `data/demo_evaluation.json`.
 
+## Verification
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 scripts/check_demo_artifact.py
+node --check app/app.js
+python3 -m py_compile server.py scripts/build_demo_artifact.py scripts/check_demo_artifact.py
+```
+
+Browser coverage is documented in [`tests/browser/README.md`](tests/browser/README.md). It exercises the readout → compare → inspect → slices → method → readiness journey, all intentional failure states, responsive layout, console errors, and failed network requests.
+
+## Repository map
+
+- `app/` — static analysis workspace;
+- `server.py` — local standard-library server with a narrow public file surface;
+- `scripts/build_demo_artifact.py` — deterministic synthetic data and evaluation builder;
+- `scripts/check_demo_artifact.py` — schema, split, target-redaction, and guard validator;
+- `docs/audit/blackbox-audit.md` — audit of the original 48-file pipeline and committed artifacts;
+- `docs/audit/repository_inventory.md` — generated file-by-file source and artifact inventory;
+- `docs/methodology.md` — evaluation design, baselines, limitations, and leakage controls;
+- `docs/data-provenance.md` — data rights and publishing boundary;
+- `docs/deployment.md` — static preview deployment notes.
+
+The original modeling scripts and presentation files remain as historical context. The current release tree intentionally omits the old prediction dump and semantic-hint artifacts because their data rights and respondent-linkability cannot be established. The audit records that boundary against the initial commit; it does not turn those historical files into validated evidence.

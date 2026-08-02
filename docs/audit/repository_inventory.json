@@ -1,0 +1,463 @@
+{
+  "baseline_commit": "0c9730f",
+  "tracked_file_count_at_baseline": 77,
+  "python_source_count_at_baseline": 48,
+  "current_tracked_file_count": 77,
+  "initial_committed_test_count": 0,
+  "source_files": [
+    {
+      "path": "Ian's Stuff/benchmark_regularized_models.py",
+      "lines": 256,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/evaluate.py",
+      "lines": 284,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/fresh_unseen_test_inference.py",
+      "lines": 274,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/generate_dataset_person_test_json.py",
+      "lines": 64,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/individual_target_hybrid_holdout.py",
+      "lines": 250,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/latent_profile_holdout_validation.py",
+      "lines": 292,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/persona_cv_validation.py",
+      "lines": 230,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/persona_holdout_validation.py",
+      "lines": 343,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/pipeline.py",
+      "lines": 1394,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/stage1_ml.py",
+      "lines": 224,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/stage1_ridge.py",
+      "lines": 123,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/stage2_llm.py",
+      "lines": 312,
+      "data_dependency": true,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/subset_survey_experiments.py",
+      "lines": 163,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/validate_stage1_ml_cv.py",
+      "lines": 178,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "Ian's Stuff/visualize_outputs.py",
+      "lines": 251,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "blackbox_pipeline.py",
+      "lines": 3336,
+      "data_dependency": true,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "mega_scripts_all_in_one.py",
+      "lines": 2099,
+      "data_dependency": true,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_accuracy_tails.py",
+      "lines": 164,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_anchor_overlay.py",
+      "lines": 633,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_direct_policy_overlay.py",
+      "lines": 158,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_mixed_qid_rowfix.py",
+      "lines": 83,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_optimal_router.py",
+      "lines": 425,
+      "data_dependency": false,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_qid_splice.py",
+      "lines": 63,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_softened_strip.py",
+      "lines": 108,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_t7_t22_recal.py",
+      "lines": 196,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_final_trust_recal.py",
+      "lines": 123,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_hybrid_beast.py",
+      "lines": 434,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/build_waterfall_router.py",
+      "lines": 266,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/compare_models_on_holdout.py",
+      "lines": 129,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/compile_offline_semantic_payloads.py",
+      "lines": 418,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/compile_swarm_semantics.py",
+      "lines": 311,
+      "data_dependency": true,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/evaluate_benchmark.py",
+      "lines": 76,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/generate_adversarial_stress_probe.py",
+      "lines": 484,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/generate_labeled_benchmark.py",
+      "lines": 231,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/generate_orthogonal_hell_probe.py",
+      "lines": 350,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/generate_random_validation_probe.py",
+      "lines": 315,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/generate_sample_test_known_ids_key.py",
+      "lines": 131,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/generate_unseen_probe.py",
+      "lines": 228,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/generate_unseen_probe_b.py",
+      "lines": 228,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/pipeline.py",
+      "lines": 994,
+      "data_dependency": true,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": false
+    },
+    {
+      "path": "src/predictor.py",
+      "lines": 3630,
+      "data_dependency": true,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/prepare_fallback_subset.py",
+      "lines": 119,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/run_real_item_holdout.py",
+      "lines": 221,
+      "data_dependency": true,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/run_semantic_transfer_holdout.py",
+      "lines": 277,
+      "data_dependency": false,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/run_semantic_transfer_suite.py",
+      "lines": 550,
+      "data_dependency": true,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "src/run_stress_test.py",
+      "lines": 92,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "submit.py",
+      "lines": 101,
+      "data_dependency": false,
+      "network_or_secret_surface": true,
+      "has_cli_entrypoint": true
+    },
+    {
+      "path": "update_best_deck.py",
+      "lines": 447,
+      "data_dependency": false,
+      "network_or_secret_surface": false,
+      "has_cli_entrypoint": true
+    }
+  ],
+  "committed_artifacts": [
+    {
+      "path": "A-Lightweight-Hybrid-System-for-Doppelganger-Prediction.pptx",
+      "type": "office-zip",
+      "slides": 10
+    },
+    {
+      "path": "Blackbox Hackathon Brief.pdf",
+      "type": "pdf",
+      "bytes": 133807,
+      "page_markers": 4
+    },
+    {
+      "path": "OCB Labs.pdf",
+      "type": "pdf",
+      "bytes": 1340943,
+      "page_markers": 0
+    },
+    {
+      "path": "OCB Labs.pptx",
+      "type": "office-zip",
+      "slides": 10
+    },
+    {
+      "path": "Scoring_guide.pdf",
+      "type": "pdf",
+      "bytes": 516826,
+      "page_markers": 4
+    },
+    {
+      "path": "approach_bold.docx",
+      "type": "office-zip",
+      "document_xml_parts": 8
+    },
+    {
+      "path": "approach_mid.docx",
+      "type": "office-zip",
+      "document_xml_parts": 8
+    },
+    {
+      "path": "approach_sureshot.docx",
+      "type": "office-zip",
+      "document_xml_parts": 8
+    },
+    {
+      "path": "outputs/final_hailmary_gridlatent65_fixed_plus_trust6.json",
+      "type": "json",
+      "top_level": "list",
+      "rows": 12513,
+      "keys": [
+        "context",
+        "options",
+        "person_id",
+        "predicted_answer",
+        "question_id",
+        "question_text",
+        "router_meta",
+        "router_source"
+      ],
+      "unique_questions": 84,
+      "unique_people": 150
+    },
+    {
+      "path": "outputs/final_hailmary_gridlatent65_fixed_plus_trust6_report.json",
+      "type": "json",
+      "top_level": "dict",
+      "keys": [
+        "base_predictions",
+        "changed_rows",
+        "changes_by_qid",
+        "output_json",
+        "trust_donor"
+      ]
+    },
+    {
+      "path": "outputs/swarm_semantic_hints.json",
+      "type": "json",
+      "top_level": "list",
+      "rows": 413,
+      "keys": [
+        "agent_votes",
+        "aggregation_notes",
+        "calibration",
+        "confidence",
+        "context",
+        "disagreement_score",
+        "empirical_anchor_candidates",
+        "empirical_matches",
+        "empirical_signal_strength",
+        "matched_domains",
+        "numeric_rule",
+        "offline_semantic_payload",
+        "option_affinities",
+        "option_signatures",
+        "question_family",
+        "question_id",
+        "question_key",
+        "question_text",
+        "relevant_derived",
+        "relevant_dimensions",
+        "response_type",
+        "semantic_confidence",
+        "trait_weights"
+      ],
+      "unique_questions": 84
+    },
+    {
+      "path": "professor_safe_qa.docx",
+      "type": "office-zip",
+      "document_xml_parts": 8
+    }
+  ],
+  "findings": [
+    "Raw survey/persona inputs are absent from the baseline commit and ignored by .gitignore.",
+    "The committed prediction JSON has predictions but no answer key.",
+    "The committed reranking report contains absolute paths outside the repository.",
+    "Original top-level BranchArena documents are unrelated historical material."
+  ]
+}
