@@ -652,7 +652,7 @@ def build_artifacts(repo_root: Path = ROOT) -> tuple[dict[str, Any], dict[str, A
         "product": "BlackBox Generalization Lab",
         "generated_from": "scripts/build_demo_artifact.py",
         "seed": SEED,
-        "github_url": "https://github.com/amlfarhad/blackbox-hackathon-ocb-labs",
+        "github_url": "https://github.com/amlfarhad/blackbox-hackathon-ocb-labs/pull/1",
         "provenance": {
             "data_status": "synthetic substitute",
             "rights_basis": "Generated locally from a fixed seed; no original respondent records or third-party data are included.",

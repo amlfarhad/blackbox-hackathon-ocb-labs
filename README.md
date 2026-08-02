@@ -22,6 +22,8 @@ Open <http://127.0.0.1:4173>.
 
 Public deployment: <https://blackbox-generalization-lab.vercel.app>.
 
+Source release for review: <https://github.com/amlfarhad/blackbox-hackathon-ocb-labs/pull/1>.
+
 The generator writes:
 
 - `data/demo_evaluation.json` — synthetic ground truth, predictions, metrics, and audit material used by tests;
