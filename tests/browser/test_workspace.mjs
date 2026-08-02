@@ -30,6 +30,10 @@ page.on("requestfailed", (request) => {
 await page.goto(`${baseUrl}/`, { waitUntil: "networkidle" });
 await page.locator("#workspace").waitFor({ state: "visible" });
 assert.equal(await page.locator("#loadingState").isHidden(), true, "loading state should clear after the payload is ready");
+await page.locator(".skip-link").focus();
+assert.equal(await page.locator(".skip-link").innerText(), "Skip to analysis");
+await page.locator(".skip-link").press("Enter");
+assert.equal(await page.locator("#mainContent").evaluate((node) => node.id), "mainContent");
 const renderedPayload = await page.evaluate(async () => {
   const response = await fetch("data/demo_payload.json", { cache: "no-store" });
   return response.json();

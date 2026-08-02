@@ -21,6 +21,9 @@
 
 [hidden] { display: none !important; }
 
+.skip-link { position: fixed; top: 10px; left: 10px; z-index: 10; padding: 9px 12px; color: var(--paper); background: var(--ink); font: 500 10px var(--mono); letter-spacing: 0.06em; text-decoration: none; transform: translateY(-160%); transition: transform 160ms ease; }
+.skip-link:focus { transform: translateY(0); outline: 2px solid var(--orange); outline-offset: 3px; }
+
 html { scroll-behavior: smooth; }
 
 body {
