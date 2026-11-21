@@ -19,9 +19,6 @@ __pycache__/
 
 # Large/generated working artifacts
 outputs/*
-!outputs/final_hailmary_gridlatent65_fixed_plus_trust6.json
-!outputs/final_hailmary_gridlatent65_fixed_plus_trust6_report.json
-!outputs/swarm_semantic_hints.json
 artifacts/
 _deck_extracted/
 _deck_render/
